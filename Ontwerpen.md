@@ -16,6 +16,8 @@ Als eerste hebben we met zijn allen samen met Cyd een eerste schets gemaakt, waa
 
 Ik wil een stappenplan maken, waarbij je al gelijk verschillende vragen krijgt op basis van je eerste keuze, of je iets aanbied of iets vraagt.
 
+Ik heb even met Koop gekeken naar deze schets en we kwamen tot de conclusie dat ik het beste dit per stap als een eigen fieldset maak. En dan met een if statement om de fieldsets van de vraag en aanbod opties heen de bijbehorende vragen toon. Ook maak ik nog een laatste stap, waar je wanneer je alle vragen hebt ingevuld alleen nog maar een verstuur knop heb. Zodat de data naar de server word gestuurd en je ook daadwerkelijk iets hebt gehad met het invullen van het formulier.
+
 
 
 
