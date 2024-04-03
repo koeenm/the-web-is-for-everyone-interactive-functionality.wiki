@@ -54,15 +54,17 @@ Ook word mijn losse vragenlijst goed getoond, de styling is er niet, maar door d
 
 <section>
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/d5c5bd67-1537-45d1-91c9-12be1bc60440)
+Ik heb ook mijn website op een oude iPod uitgetest. Deze werkte wat minder goed dan op de Nokia. Mijn hamburger menu word namelijk getoond, zonder dat het hamburger icoon te zien is. Dit is niet zo goed, want aangezien hij de hele breedte opneemt (ook al is dat niet goed te zien) kan je niet op de data klikken. Dit zorgt er voor dat je alleen de navigatie kan gebruiken, wat dus betekend dat je niet naar een detailpagina kan navigeren, dat je bij de veelgestelde vragen niet de uitleg van de summary kan openen, want een < details > en < summary > ondersteund deze iPod wel. Wat handig is te weten.
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/4d43d0bc-4d9d-40a0-85d2-c61fdb19b0d8)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/d5c5bd67-1537-45d1-91c9-12be1bc60440">
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/7bd6264e-9ecb-451c-840e-2efe760baabf)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/4d43d0bc-4d9d-40a0-85d2-c61fdb19b0d8">
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/333954c4-3f57-4ee7-886f-206f36c411e3)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/7bd6264e-9ecb-451c-840e-2efe760baabf">
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/5b2a2e2a-004c-4e4b-b321-5c8e91fe6710)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/333954c4-3f57-4ee7-886f-206f36c411e3">
+
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/5b2a2e2a-004c-4e4b-b321-5c8e91fe6710">
 
 
 </section>
