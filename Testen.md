@@ -20,6 +20,8 @@ De doelgroep van mijn website zijn alle mensen uit Amsterdam West. Wat dus betek
 
 Ik heb mijn website op verschillende apparaten getest. Om een beetje te kunnen begrijpen hoe oudere apparaten, die mogelijk word gebruikt door gebruikers van mijn website, mijn site tonen.
 
+### Nokia
+
 Op een Nokia met windows 8 moet je, wanneer je je link van je website invult eerst nog handmatig de http veranderen naar een https link. Anders laad de website niet.
 
 <section>
@@ -51,6 +53,8 @@ Ook word mijn losse vragenlijst goed getoond, de styling is er niet, maar door d
 <img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/602d6011-982c-4fab-9e1f-10af45ad70da">
 
 </section>
+
+### iPod
 
 <section>
 
