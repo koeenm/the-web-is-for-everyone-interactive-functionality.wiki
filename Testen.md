@@ -18,3 +18,5 @@ De doelgroep van mijn website zijn alle mensen uit Amsterdam West. Wat dus betek
 
 ## Device test
 
+Op een Nokia met windows 8 moet je, wanneer je je link van je website invult eerst nog handmatig de http veranderen naar een https link. Anders laad de website niet.
+
