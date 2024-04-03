@@ -10,6 +10,7 @@ We beginnen met de zero state, dit is de state van de website of, in dit geval h
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/ba4737ce-5f98-48d9-aa50-ec63fe91500e">
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/29e62746-d58f-4a20-8e7d-7bf4c23ee07b">
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/986f1043-88c7-455f-b934-ca44f66ca7c1">
+
 En als laatste heb je de succes state, deze word getoond wanneer je de volledige vragenlijst hebt voltooid.
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/c6e797b9-07a6-4133-a1db-ef9f6cbd1e81">
 
