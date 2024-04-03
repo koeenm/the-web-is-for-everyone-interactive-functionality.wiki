@@ -20,3 +20,18 @@ De doelgroep van mijn website zijn alle mensen uit Amsterdam West. Wat dus betek
 
 Op een Nokia met windows 8 moet je, wanneer je je link van je website invult eerst nog handmatig de http veranderen naar een https link. Anders laad de website niet.
 
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/4e9e7b17-1e2e-48dd-8b79-28781de22dcd)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/7e8a6451-d1a4-462d-98f0-734f4b3e9d95)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/c86edc16-30f4-4da6-8233-748fc2a063c1)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/819d5934-befb-428c-901d-b51f4e81a602)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/a8fc3453-e874-4fe6-8872-831b6d91cd05)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/463e90e0-58e7-45c1-95b8-c5a9e264ab5f)
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/602d6011-982c-4fab-9e1f-10af45ad70da)
+
+
