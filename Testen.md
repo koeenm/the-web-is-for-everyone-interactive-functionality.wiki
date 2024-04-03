@@ -18,20 +18,38 @@ De doelgroep van mijn website zijn alle mensen uit Amsterdam West. Wat dus betek
 
 ## Device test
 
+Ik heb mijn website op verschillende apparaten getest. Om een beetje te kunnen begrijpen hoe oudere apparaten, die mogelijk word gebruikt door gebruikers van mijn website, mijn site tonen.
+
 Op een Nokia met windows 8 moet je, wanneer je je link van je website invult eerst nog handmatig de http veranderen naar een https link. Anders laad de website niet.
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/4e9e7b17-1e2e-48dd-8b79-28781de22dcd)
+<section>
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/7e8a6451-d1a4-462d-98f0-734f4b3e9d95)
+Je ziet gelijk dat de css niet goed word getoond. Display flex word niet herkend, en javascript werkt ook niet. Dus staat het menu onder elkaar. Al is dit niet een heel groot probleem aangezien je de navigatie nog steeds goed kan gebruiken. 
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/c86edc16-30f4-4da6-8233-748fc2a063c1)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/4e9e7b17-1e2e-48dd-8b79-28781de22dcd">
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/819d5934-befb-428c-901d-b51f4e81a602)
+Wanneer je naar een overzichts pagina gaat word alle informatie gewoon als normaal geladen, op het plaatje na. Nog steeds kan je begrijpen waar het om gaat omdat de titel van het initiatief nog steeds word laten zien.
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/a8fc3453-e874-4fe6-8872-831b6d91cd05)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/7e8a6451-d1a4-462d-98f0-734f4b3e9d95">
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/463e90e0-58e7-45c1-95b8-c5a9e264ab5f)
+Ook is de detail pagina goed en overzichtelijk. En mist als enige het plaatje. De informatie is goed te zien en duidelijk te lezen. 
 
-![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/602d6011-982c-4fab-9e1f-10af45ad70da)
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/c86edc16-30f4-4da6-8233-748fc2a063c1">
+
+Bij de veelgestelde vragen is het anders dan op een moderner apparaat. Ik heb gebruik gemaakt van een < details > en < summary >. Op dit oude apparaat word de uitleg van mijn summary in een keer getoond, maar wanneer je dit op een moderner apparaat opent, moet je eerst op de summary klikken, waarna de volgende informatie word getoond.
+
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/819d5934-befb-428c-901d-b51f4e81a602">
+
+Ook werkt op oude apparaten dialog niet. Hij toont gelijk de vragenlijst vanuit mijn dialog, wat goed is zodat de website nog steeds bruikbaar is, ookal herkend hij niet de dialog.
+
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/a8fc3453-e874-4fe6-8872-831b6d91cd05">
+
+Ook word mijn losse vragenlijst goed getoond, de styling is er niet, maar door de 'core functionality' van mijn website. Dus een goed opgebouwde html, is deze pagina nog steeds goed te gebruiken.
+
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/463e90e0-58e7-45c1-95b8-c5a9e264ab5f">
+
+<img height=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/602d6011-982c-4fab-9e1f-10af45ad70da">
+
+</section>
 
 
