@@ -16,5 +16,5 @@ Dit komt omdat dit een < div > is en geen < a >. Ik ben er samen met Joost, Samm
 
 De doelgroep van mijn website zijn alle mensen uit Amsterdam West. Wat dus betekend dat de leeftijd kan varieren van heel jong tot heel oud. Maar over het algemeen weten oude mensen websites minder goed te gebruiken dan jongere mensen. Waardoor je alles heel erg duidelijk moet aangeven en het zo gebruiksvriendelijk mogelijk moet maken.
 
-## Browser test
+## Device test
 
