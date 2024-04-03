@@ -12,6 +12,7 @@ We beginnen met de zero state, dit is de state van de website of, in dit geval h
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/986f1043-88c7-455f-b934-ca44f66ca7c1">
 
 En als laatste heb je de succes state, deze word getoond wanneer je de volledige vragenlijst hebt voltooid.
+
 <img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/c6e797b9-07a6-4133-a1db-ef9f6cbd1e81">
 
 Het voert nu nog niks door en ik heb nog niet alle css gedaan, maar hij begint vorm te krijgen. 
