@@ -84,6 +84,15 @@ Hierna was er wel een klein 'probleempje'.
 
 Wanneer je op de detailpagina was zou je een knop verwachten die je kan gebruiken om te reageren op een initiatief. Zodat er een manier is om contact op te nemen en/of op de advertentie te reageren of beantwoorden. Want nu is het nog een beetje vaag om te weten waar je dit zou kunnen doen.
 
+Ook was er niet genoeg padding onderaan, waardoor het leek alsof je niet alle informatie kreeg:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/a67ee5b8-4b10-4d56-993e-b63605efcabb)
+
+Het gaat hier om de padding onderaan. Ik heb dit na dit gehoord te hebben veranderd:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/1fc4047c-26cb-4470-b098-3ba365debe3d)
+
+
 #### Vragenlijst
 
 Hierbij waren er wat meer opstoppingen. Mijn moeder heeft wel ervaringen met vragenlijsten maken en ze kwam hier met meerdere goede punten die ik zelf nog niet had bedacht of echt bij had stilgestaan.
@@ -113,6 +122,8 @@ In dit nieuwe deel is de 'uitgebreidere' uitleg niet meer required, omdat dit so
 Tot slot is een sterretje heel handig, waarmee je aangeeft of je een veld verplicht moet invullen. Eerst had ik dit niet en was dit dus onduidelijk, maar nu heb ik overal waar het nodig is een sterretje achter de vraag gezet:
 
 ![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/efeac7d1-8446-4c95-8cff-e21757d0e22f)
+
+
 
 
 
