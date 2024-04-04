@@ -6,7 +6,7 @@ Dit heeft er voor geresulteerd dat ik niet het gevoel heb dat we uberhaupt worde
 
 Daarom heb ik aan anderen gevraagd om hulp bij de feedback te krijgen en daar heb ik wel veel uit gekregen:
 
-## Feedback
+# Feedback
 
 Als eerste schreef Sammy en heel uitgebreide issue, met daarin verschillende dingen die ze aansneed:
 
@@ -68,3 +68,42 @@ https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/blob
 Ze suggereerde hier een div of een article element van te maken. En ik heb er een article element van gemaakt.
 
 Ook heb ik iets gestyled in mijn html binnen een bepaalde partial. Ik heb dit gedaan omdat dit mijn handiger leek aangezien ik dit stukje styling alleen voor deze pagina nodig heb.
+
+
+### User test
+
+Ik ben samen met mijn moeder gaan kijken naar hoe zij de site zou gebruiken en of er genoeg logica in zit dat hij makkelijk te gebruiken is. Ik heb meerdere punten gevonden waar verbetering in zat.
+
+#### Detailpagina
+
+Als allereerste was het handig dat, wanneer je op een overzichtspagina bent je niet alleen op de knop 'meer informatie' hoeft te klikken, maar je kan op het hele kaartje klikken om vervolgens door te worden gestuurd naar de detailpagina:
+
+<img width=600 src="https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/fff9b214-ef35-4c0e-8ff6-510197aba9de">
+
+Hierna was er wel een klein 'probleempje'. 
+
+Wanneer je op de detailpagina was zou je een knop verwachten die je kan gebruiken om te reageren op een initiatief. Zodat er een manier is om contact op te nemen en/of op de advertentie te reageren of beantwoorden. Want nu is het nog een beetje vaag om te weten waar je dit zou kunnen doen.
+
+#### Vragenlijst
+
+Hierbij waren er wat meer opstoppingen. Mijn moeder heeft wel ervaringen met vragenlijsten maken en ze kwam hier met meerdere goede punten die ik zelf nog niet had bedacht of echt bij had stilgestaan.
+
+Als eerste puntje heb ik een dropdown:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/b88e31a6-0ca1-4f80-9ecb-854d806f68ab)
+
+Hier staat al Westerpark geselecteerd, maar hierdoor zouden mensen snel geneigd kunnen zijn deze vraag over te slaan omdat er al een optie staat. Hierdoor kan ik in plaats daarvan beter eerst een placeholder neer kunnen zetten waarin staat 'Kies' of iets dergelijks. Hierdoor gaan mensen zelf al echt een buurt uitzoeken en minder snel deze vraag over het hoofd zien.
+
+Het was erg goed dat wanneer je een datum wilde uit kiezen, je gelijk een kalender optie krijgt: 
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/a80cc570-35cf-43a3-a9d0-d3fb5bd91c3c)
+
+Dit maakt het invullen een stuk betrouwbaarder want het kan nu eigenlijk niet mis gaan.
+
+Ook zou het 'hou zou je je initiatief uitgebreid uitleggen?' vrij dubbelop kunnen zijn en daardoor niet ingevuld worden:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/d0e9759c-2cbc-427b-bf39-6c57270c8749)
+
+Dit heb ik dus veranderd naar:
+
+
