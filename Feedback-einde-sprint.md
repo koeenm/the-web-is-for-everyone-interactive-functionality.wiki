@@ -106,4 +106,13 @@ Ook zou het 'hou zou je je initiatief uitgebreid uitleggen?' vrij dubbelop kunne
 
 Dit heb ik dus veranderd naar:
 
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/d98e1c65-2f4a-4559-b44c-4611f853fcb3)
+
+In dit nieuwe deel is de 'uitgebreidere' uitleg niet meer required, omdat dit soms gewoon niet nodig is. Ook staat er nu alleen of je nog meer zou kunnen toelichten, wat dus betekend dat je niet dubbelop dingen zou hoeven te schrijven.
+
+Tot slot is een sterretje heel handig, waarmee je aangeeft of je een veld verplicht moet invullen. Eerst had ik dit niet en was dit dus onduidelijk, maar nu heb ik overal waar het nodig is een sterretje achter de vraag gezet:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/efeac7d1-8446-4c95-8cff-e21757d0e22f)
+
+
 
