@@ -10,6 +10,12 @@ Daarom heb ik aan anderen gevraagd om hulp bij de feedback te krijgen en daar he
 
 Als eerste schreef Sammy en heel uitgebreide issue, met daarin verschillende dingen die ze aansneed:
 
+
+### Link naar deze issue:
+https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/issues/4
+
+In dit volgende stukjes zijn een paar links te vinden. Deze linken naar stukjes code en zijn als code snippets te zien wanneer je er op klikt, of wanneer je de issue opent die hier boven gelinkt staat
+
 <article>
 
 ### Vormgeving
@@ -62,6 +68,3 @@ https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/blob
 Ze suggereerde hier een div of een article element van te maken. En ik heb er een article element van gemaakt.
 
 Ook heb ik iets gestyled in mijn html binnen een bepaalde partial. Ik heb dit gedaan omdat dit mijn handiger leek aangezien ik dit stukje styling alleen voor deze pagina nodig heb.
-
-### Link naar deze issue:
-https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/issues/4
