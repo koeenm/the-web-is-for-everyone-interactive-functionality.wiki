@@ -68,6 +68,87 @@ previousBtns.forEach((btn, index) => {
 ``` 
 Als ik naar deze code kijk dan zou ik denken, dit is vrijwel hetzelfde als wanneer je op de 'volgende' knop wilt klikken, er staat 'index - 1' wat er dus naar duidt dat hij 1 dialog terug moet gaan. Maar dit blijkt niet het geval, hij gaat 2 dialogs terug en ik zie dat de :backdrop die ik heb toegevoegd 2x zo vel word. Wat er op duidt dat er 2 dialogs tegelijkertijd zijn geactiveerd.
 
+De ::backdrop:
+
+``` css 
+::backdrop {
+    backdrop-filter: blur(0.5em);
+}
+```
+
+## FAQ
+
+Bij de deeltaak Progressive Enhancement heb ik mij laten inspireren door de faq opdracht. Hierbij kan je op een 'details' element klikken waarna er een 'summary' element word getoond: 
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/67b09879-3f17-4925-bc1c-f0662085dd6d)
+
+Dit is vrij makkelijk te maken met html:
+
+``` html
+<article>
+    <details><summary> Wat kan ik met deze website?</summary>
+    <p>Met deze website kan je verschillende initiatieven opzoeken, als jezelf op zoek bent naar een dienst dan kan je hier naar zoeken, maar je kan ook jezelf aanmelden om een dienst te vervullen.</p> 
+    </details>
+
+    <details><summary> Waar kan ik mezelf aanmelden?</summary>
+    <p>Op de <a href="/aanmelden">Aanmelden pagina</a> kun je de gegevens van jou aangeboden, of gevraagde dienst invullen. Hierna zullen wij aan de slag gaan om deze aanvraag of aanbod te verwerken en zullen we deze hierna op de website plaatsen.</p> 
+    </details>
+</article>
+```
+
+Nu ziet het er nog niet zo mooi uit:
+
+![image](https://github.com/koeenm/the-web-is-for-everyone-interactive-functionality/assets/144009715/f7ed617c-e901-4e6e-b20e-c0ce151f99ca)
+
+Maar met css kan je dit mooi vormgeven waardoor het en beter te gebruiken is en het er gewoon mooier uit ziet:
+
+``` css
+    details {
+        padding: 1em;
+        margin-block: 1em;
+        border: 2px solid var(--colorOne);
+        border-radius: 0.5em;
+        width: fit-content;
+        cursor: pointer;
+        font-weight: 500;
+        max-width: 45em;
+    }
+
+    summary {
+        color: var(--colorOne);
+    }
+
+    details[open] {
+        border: none;
+        padding: 0;
+    }
+
+    details[open] p {
+        padding: 1em;
+        border-radius: 0 0.5em 0.5em 0.5em;
+        margin: 0;
+    }
+
+    details[open] p,
+    details[open] summary {
+        background-color: var(--colorOne);
+        color: var(--colorTwo);
+
+        a {
+        color: blue;
+        text-decoration: underline;
+    }
+    }
+
+    details[open] summary {
+        border-radius: 0.5em 0.5em 0 0;
+        width: fit-content;
+        padding: 1em;
+        color: var(--colorTwo);
+    }
+```
+ 
+
 ## Database koppelen
 
 Met Directus ondersteun je de website, hiermee kan je informatie en data ophalen uit de database
